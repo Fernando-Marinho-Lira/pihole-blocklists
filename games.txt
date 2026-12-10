@@ -1,0 +1,3 @@
+# Lista personalizada de bloqueio de jogos para Pi-hole
+# Sites adicionados manualmente
+poki.com
