@@ -1,0 +1,77 @@
+! Lista de bloqueio de jogos de azar, apostas e cassinos
+! Formato: Adblock / Pi-hole FTL 5.22+
+! Repositório: https://github.com/Fernando-Marinho-Lira/pihole-blocklists
+! Fonte complementar atualizada (lista extensa HaGeZi Gambling):
+! https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/gambling.txt
+!
+! Esta lista local é uma seleção inicial de domínios conhecidos.
+! Para cobertura ampla e atualizações frequentes, adicione também a fonte HaGeZi
+! diretamente em Group Management > Adlists no Pi-hole.
+
+||betano.com^
+||betano.bet.br^
+||bet365.com^
+||bet365.bet.br^
+||betfair.com^
+||betfair.bet.br^
+||sportingbet.com^
+||sportingbet.bet.br^
+||blaze.com^
+||blaze.bet.br^
+||kto.com^
+||kto.bet.br^
+||betnacional.com^
+||betnacional.bet.br^
+||pixbet.com^
+||pixbet.bet.br^
+||estrelabet.com^
+||estrelabet.bet.br^
+||bet7k.com^
+||bet7k.bet.br^
+||superbet.com^
+||superbet.bet.br^
+||betsson.com^
+||betsson.bet.br^
+||novibet.com^
+||novibet.bet.br^
+||vaidebet.com^
+||vaidebet.bet.br^
+||1xbet.com^
+||1xbet.bet.br^
+||betway.com^
+||betway.bet.br^
+||rivalo.com^
+||rivalo.bet.br^
+||betboo.com^
+||betboo.bet.br^
+||betmotion.com^
+||betmotion.bet.br^
+||br4bet.com^
+||br4bet.bet.br^
+||onabet.com^
+||onabet.bet.br^
+||galera.bet^
+||galerabet.bet.br^
+||esportiva.bet^
+||esportivabet.bet.br^
+||apostaganha.com^
+||casino.com^
+||888casino.com^
+||888.com^
+||stake.com^
+||roobet.com^
+||bc.game^
+||1win.com^
+||mostbet.com^
+||22bet.com^
+||22casino.com^
+||parimatch.com^
+||dafabet.com^
+||fun88.com^
+||gg.bet^
+||leovegas.com^
+||mrgreen.com^
+||casumo.com^
+||pokerstars.com^
+||partypoker.com^
+||bodog.com^
