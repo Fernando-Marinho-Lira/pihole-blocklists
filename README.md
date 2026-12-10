@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="pihol.png" alt="Projeto Pi-hole DNS Blocklists" width="650">
+</p>
+
 # Pi-hole Blocklists
 
 ## Listas personalizadas de bloqueio DNS
