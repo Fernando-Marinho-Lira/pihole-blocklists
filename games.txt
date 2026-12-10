@@ -8372,3 +8372,6 @@ www.play2048.co
 ||zyngapoker.com^
 ||zyraffa.pl^
 ||zzstudios.com^
+
+# Epic Games Store — página de jogos grátis
+store.epicgames.com
