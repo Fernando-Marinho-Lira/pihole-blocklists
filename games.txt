@@ -149,7 +149,6 @@ kirka.io
 www.kirka.io
 voxiom.io
 www.voxiom.io
-krunker.io
 tetr.io
 www.tetr.io
 bonk.io
