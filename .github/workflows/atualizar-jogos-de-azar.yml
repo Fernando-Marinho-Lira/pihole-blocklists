@@ -1,0 +1,60 @@
+name: Atualizar lista de jogos de azar
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "30 15 * * *"
+
+permissions:
+  contents: write
+
+jobs:
+  update-gambling:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Baixar repositório
+        uses: actions/checkout@v4
+      - name: Mesclar lista HaGeZi
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          from urllib.request import urlopen
+          import re
+
+          path = Path("Jogos de azar.txt")
+          source_url = "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/gambling.txt"
+          current = path.read_text(encoding="utf-8")
+          remote = urlopen(source_url, timeout=120).read().decode("utf-8")
+
+          rule_re = re.compile(r"^\|\|[^\s^]+\^$")
+          existing_rules = {line.strip() for line in current.splitlines() if rule_re.match(line.strip())}
+          remote_rules = sorted({line.strip() for line in remote.splitlines() if rule_re.match(line.strip())})
+          additions = [rule for rule in remote_rules if rule not in existing_rules]
+
+          version = re.search(r"^! Version: (.+)$", remote, re.M)
+          modified = re.search(r"^! Last modified: (.+)$", remote, re.M)
+          header = current.split("! Regras adicionais importadas da HaGeZi Gambling", 1)[0].rstrip()
+          merged = (
+              header
+              + "\n\n! Regras adicionais importadas da HaGeZi Gambling"
+              + "\n! Versao da fonte: " + (version.group(1) if version else "não informada")
+              + "\n! Atualização da fonte: " + (modified.group(1) if modified else "não informada")
+              + "\n" + "\n".join(additions) + "\n"
+          )
+          path.write_text(merged, encoding="utf-8")
+          print(f"Regras na fonte: {len(remote_rules)}")
+          print(f"Regras locais anteriores: {len(existing_rules)}")
+          print(f"Novas regras adicionadas: {len(additions)}")
+          print(f"Total final de regras: {len(existing_rules | set(remote_rules))}")
+          PY
+      - name: Salvar atualização no GitHub
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "Jogos de azar.txt"
+          if git diff --cached --quiet; then
+            echo "Lista já está atualizada."
+          else
+            git commit -m "Atualiza lista de jogos de azar HaGeZi"
+            git push
+          fi
