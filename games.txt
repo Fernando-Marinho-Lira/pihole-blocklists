@@ -8378,3 +8378,4 @@ store.epicgames.com
 # Domínios adicionais
 api.epicgames.dev
 cdngarenanow-a.akamaihd.net
+rockstargames.com
