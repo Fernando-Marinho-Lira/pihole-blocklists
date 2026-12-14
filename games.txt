@@ -8374,3 +8374,7 @@ www.play2048.co
 
 # Epic Games Store — página de jogos grátis
 store.epicgames.com
+
+# Domínios adicionais
+api.epicgames.dev
+cdngarenanow-a.akamaihd.net
