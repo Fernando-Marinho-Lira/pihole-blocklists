@@ -8171,3 +8171,11 @@ connect.facebook.net
 edge-mqtt.facebook.com
 graph-fallback.instagram.com
 i-fallback.instagram.com
+
+# Domínios adicionais identificados no Query Log do Pi-hole
+scontent-fallback.cdninstagram.com
+scontent.cdninstagram.com
+instagram.fstu2-1.fna.fbcdn.net
+scontent-gig4-2.cdninstagram.com
+edge-mqtt-fallback.facebook.com
+b-graph.facebook.com
