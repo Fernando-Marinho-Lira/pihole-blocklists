@@ -8345,3 +8345,9 @@ static-gru1-3.xx.fbcdn.net
 external-gru1-3.xx.fbcdn.net
 a91d7705-2491-4323-bc46-48f96e9db3ea-netseer-ipaddr-assoc.xz.fbcdn.net
 a91d7705-2491-4323-bc46-48f96e9db3ea-netseer-ipaddr-assoc.xy.fbcdn.net
+
+# Domínios adicionados da atualização HaGeZi Social Networks (versão 2026.1211.2216.11) em 16/12/2026.
+xn--69a.xn--99axc.xn--y9a3aq
+xn--69aa8bzb.xn--y9a3aq
+xn--y9a6bah4ck.xn--y9a3aq
+xn--y9aey5fdz.xn--y9a3aq
