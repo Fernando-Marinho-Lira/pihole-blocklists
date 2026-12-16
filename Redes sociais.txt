@@ -8162,3 +8162,10 @@ www.ok.ru
 www.line.me
 www.clubhouse.com
 www.threads.social
+i.instagram.com
+graph.instagram.com
+test-gateway.instagram.com
+scontent-gig4-1.cdninstagram.com
+graph.facebook.com
+connect.facebook.net
+edge-mqtt.facebook.com
