@@ -8174,6 +8174,7 @@ wuffi.es
 wug.fun
 wuma.vc
 wundersphere.com
+www-fallback.facebook.com
 www-facebook.com
 www.500px.com
 www.bsky.app
