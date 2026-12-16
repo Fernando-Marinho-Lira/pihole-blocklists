@@ -8379,3 +8379,4 @@ store.epicgames.com
 api.epicgames.dev
 cdngarenanow-a.akamaihd.net
 rockstargames.com
+datarouter.ol.epicgames.com
