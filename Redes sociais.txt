@@ -8206,3 +8206,5 @@ f0b1b56c-5e43-485a-9543-7fca3a7e6c89-netseer-ipaddr-assoc.xy.fbcdn.net
 f0b1b56c-5e43-485a-9543-7fca3a7e6c89-netseer-ipaddr-assoc.xz.fbcdn.net
 chat-e2ee-mini-fallback.facebook.com
 static-fallback.xx.fbcdn.net
+lookaside-fallback.facebook.com
+traffic-nts-ip-assoc.xz.fbcdn.net
