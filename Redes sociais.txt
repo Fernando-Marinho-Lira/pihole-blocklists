@@ -8339,3 +8339,9 @@ zy.gy
 zyi.io
 scontent-fallback.xx.fbcdn.net
 scontent-gig4-1.xx.fbcdn.net
+web-fallback.facebook.com
+gateway.facebook.com
+static-gru1-3.xx.fbcdn.net
+external-gru1-3.xx.fbcdn.net
+a91d7705-2491-4323-bc46-48f96e9db3ea-netseer-ipaddr-assoc.xz.fbcdn.net
+a91d7705-2491-4323-bc46-48f96e9db3ea-netseer-ipaddr-assoc.xy.fbcdn.net
