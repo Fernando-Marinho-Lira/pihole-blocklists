@@ -8198,3 +8198,9 @@ z-m-gateway.facebook.com
 scontent.fgig29-1.fna.fbcdn.net
 scontent.frao7-1.fna.fbcdn.net
 b-graph-fallback.facebook.com
+payments-graph-fallback.facebook.com
+scontent.frao1-2.fna.fbcdn.net
+scontent-gig4-2.xx.fbcdn.net
+scontent.frao1-1.fna.fbcdn.net
+f0b1b56c-5e43-485a-9543-7fca3a7e6c89-netseer-ipaddr-assoc.xy.fbcdn.net
+f0b1b56c-5e43-485a-9543-7fca3a7e6c89-netseer-ipaddr-assoc.xz.fbcdn.net
