@@ -8195,3 +8195,4 @@ sonar6.xy.fbcdn.net
 traffic-nts-ip-assoc.xy.fbcdn.net
 web.facebook.com
 z-m-gateway.facebook.com
+scontent.fgig29-1.fna.fbcdn.net
