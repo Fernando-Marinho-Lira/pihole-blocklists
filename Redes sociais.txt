@@ -8337,3 +8337,5 @@ zuckerberg.net
 zug.network
 zy.gy
 zyi.io
+scontent-fallback.xx.fbcdn.net
+scontent-gig4-1.xx.fbcdn.net
