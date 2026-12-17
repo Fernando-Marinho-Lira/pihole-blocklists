@@ -8380,3 +8380,7 @@ api.epicgames.dev
 cdngarenanow-a.akamaihd.net
 rockstargames.com
 datarouter.ol.epicgames.com
+
+# Domínios identificados como permitidos no Pi-hole — 17/12/2026
+content.garena.com
+datarouter-prod.ak.epicgames.com
